@@ -1,4 +1,7 @@
 # ⚡ SignalShift_LED
+
+![logo](logo.png)
+
 **Author:** Moamen El-Sayed Abouhaty
 **Category:** Embedded Systems / Audio Visualization
 
